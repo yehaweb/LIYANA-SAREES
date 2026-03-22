@@ -1,0 +1,196 @@
+html{
+    scroll-behavior: smooth;
+    margin-bottom: 100px;
+}
+
+
+
+.btn btn-secondary dropdown-toggle{
+    margin-left: 500PX;
+}
+#ok{
+    margin-left: 1000px;
+    margin-top: 10px;
+    color: black;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#op{
+    text-align: center;
+}
+#tr{
+    margin-right: 10px;
+    color: black;
+
+}
+#ty{
+    margin-right: 10px;
+    color: black;
+}
+#th{
+    margin-right: 10px;
+    color: black;
+    
+}
+#tu{
+    color: black;
+    
+}
+#honda{
+    text-align: center;
+}
+#ma{
+    width: 500px;
+    align-items: center;
+    margin-left: 450px;
+    border-radius: 50px;
+}
+#pk{
+    margin-top: -700px;
+    margin-bottom: -200px;
+    margin-left: 650px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: red;
+    text-align: center;
+}
+#o{
+    width: 500px;
+    margin-top: 200px;
+    margin-right: -400px;
+    margin-left: 100px;
+    border-radius: 50px;
+}
+#as{
+    margin-left: 300px;
+    margin-top: -300px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#name{
+    color: black;
+    margin-left: 300px;
+}
+#gona{
+    margin-top: 300px;
+    margin-left: 680px;
+    color: red;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.ball {
+  width: 50px;
+  height: 50px;
+  position: fixed;
+  border-radius: 50%;
+  top: 10px;
+  left: 10px;
+  right: 20px;
+  border: 3px solid black;
+  backdrop-filter: blur(100px);
+  
+}
+#logo{
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    border-radius: 50%;
+    top: -5px;
+    left: -5px;
+    right: 20px;
+     border: 3px solid black;
+    backdrop-filter: blur(100px);
+}
+#yeha{
+    display: flex;
+    margin-left: 130px;
+    margin-top: 20px;
+   
+}
+#cam{
+    margin-bottom: 900px; 
+}
+#ca{
+    margin-bottom: 900px;
+}
+#cart{
+    margin-bottom: 900px;
+}
+#so{
+    margin-bottom: 900px;
+}
+#lolc{
+    margin-bottom: 800px;
+    margin-top: -800px;
+    margin-right: 400px;
+    margin-left: 550px;
+}
+#qand{
+    margin-top: 70px;
+}
+#buddi{
+    margin-top:  -700px;
+    margin-left: 170px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    font-size: 70px;
+    border: 10px solid black;
+    background-color: blue;
+    height: 500px;
+    width: 1100px;
+}
+#yeh{
+    font-size: 50px;
+    margin-left: 300px;
+    margin-top: -400px;
+    color: white;
+    font-family: cursive;
+}
+#ye{
+    font-size: 50px;
+    margin-left: 700px;
+    margin-top: -70px;
+    font-family: cursive;
+    color: white;
+
+}
+#lanka{
+    margin-left: 400px;
+}
+#y{
+    font-size: 50px;
+    color: white;
+    font-family: cursive;
+    margin-top: 20px;
+    margin-left: 300px;
+}
+#p{
+    font-size: 50px;
+    color: white;
+    font-family: cursive;
+    margin-left: 700px;
+    margin-top: -70px;
+}
+#l{
+    font-size: 50px;
+    color: darkorange;
+    font-family: cursive;
+    margin-top: 90px ;
+    margin-left: 500px;
+}
+
+@media(max-width: 430px){
+    #home{
+        width: 5000px;
+    }
+    #ok{
+        margin-left: 2500px;
+    }
+    #honda{
+        margin-top: 50px;
+    }
+    #ma{
+        margin-left: 2250px;
+    }
+    #about{
+        margin-left: 6000;
+        margin-top: 200px;
+    }
+}
